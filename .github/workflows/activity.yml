@@ -17,6 +17,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # A re-run reuses the original commit; start from the current main so the push fast-forwards.
+          ref: main
       - run: node --test scripts/activity.test.mjs
       - run: node scripts/activity.mjs
         env:
