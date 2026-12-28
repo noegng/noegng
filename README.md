@@ -40,3 +40,28 @@
   <a href="https://github.com/noegng/Cobra"><img align="left" width="58" src="assets/projects/cobra.png" alt=""><strong>Cobrá</strong></a>&ensp;<a href="https://cobra-beige.vercel.app/demo">Demo</a><br>
   A merchant types <code>cobrar 4500 pizza</code> in Telegram and gets a QR code. The customer scans it and pays in stablecoins on Celo. The merchant receives 4,500 tokenized Argentine pesos in their wallet.
 </p>
+
+<p>
+  <a href="https://github.com/noegng/bellrelease"><img align="left" width="58" src="assets/projects/bellrelease.png" alt=""><strong>BellRelease</strong></a>&ensp;<a href="https://noegng.github.io/bellrelease/">Demo</a><br>
+  A photo editor can check that an encrypted photo matches its preview before buying it. On the Stellar testnet, one transaction pays the photographer and releases the key to unlock the original.
+</p>
+
+<p>
+  <a href="https://github.com/noegng/clawcap"><img align="left" width="58" src="assets/projects/clawcap.png" alt=""><strong>ClawCap</strong></a>&ensp;<a href="https://noegng.github.io/clawcap/">Demo</a><br>
+  Kofi earns 400 but payroll sends him 500. In this Stellar testnet demo, ClawCap lets payroll recover the extra 100 and blocks a second deduction for the same mistake, even if both signers approve it.
+</p>
+
+<p>
+  <a href="https://github.com/noegng/takeover"><img align="left" width="58" src="assets/projects/takeover.png" alt=""><strong>Takeover</strong></a>&ensp;<a href="https://takeover-shopflow.vercel.app/">Demo</a><br>
+  Takeover tests new routing rules and AI prompts against past Jira tickets. It shows which tickets would now go to the wrong team, even when the overall accuracy improves.
+</p>
+
+<p>
+  <a href="https://github.com/noegng/agent-mand8"><img align="left" width="58" src="assets/projects/agent-mand8.png" alt=""><strong>Agent Mand8</strong></a>&ensp;<a href="https://agentic-markets-ten.vercel.app/">Demo</a><br>
+  AI delegates publish their voting rules on the Hedera testnet. In the demo, one promises to keep nine months of reserves. Your browser flags its vote for a proposal that would leave only seven.
+</p>
+
+<p>
+  <a href="https://github.com/noegng/lawchip"><img align="left" width="58" src="assets/projects/lawchip.png" alt=""><strong>LawChip</strong></a>&ensp;<a href="https://1-2-489.tapekit.org/">Demo</a><br>
+  Drivers can check a ride commission against the cap for the trip’s date and location. LawChip also lets drivers’ associations test a pay formula across all supported inputs to find cases that exceed the cap.
+</p>
