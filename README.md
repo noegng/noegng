@@ -13,7 +13,7 @@
 
 <p>
   <a href="https://github.com/noegng/icm-core"><img align="left" width="58" src="assets/projects/icm.png" alt=""><strong>ICM Core</strong></a>&ensp;<a href="https://github.com/noegng/icm-core#quickstart">Quickstart</a><br>
-  ICM Core selects instructions for each coding task from a local Markdown library. Ask about pagination, for example, and your agent gets the relevant API rules without loading the entire handbook.
+  Local-first <strong>meta-harness</strong> and deterministic <strong>context-engineering</strong> router for AI coding agents (Claude Code, Codex, MCP). Routes only the exact Markdown rules each prompt needs under a strict <strong>token budget</strong> via pre-routing <strong>agent hooks</strong> and an <strong>MCP server</strong>, with built-in <strong>evals</strong> and zero runtime LLM calls.
 </p>
 
 <p>
