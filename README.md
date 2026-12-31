@@ -4,9 +4,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/noegng#js-contribution-activity-description"><strong><!-- contributions -->1,782</strong></a>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year
+  <a href="https://github.com/noegng#js-contribution-activity-description"><strong><!-- contributions -->1,786</strong></a>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year
   &emsp;
-  <a href="https://github.com/search?q=author%3Anoegng+is%3Apr+is%3Apublic&amp;type=pullrequests"><strong><!-- prs -->129</strong></a>&nbsp;public&nbsp;pull&nbsp;requests
+  <a href="https://github.com/search?q=author%3Anoegng+is%3Apr+is%3Apublic&amp;type=pullrequests"><strong><!-- prs -->133</strong></a>&nbsp;public&nbsp;pull&nbsp;requests
 </p>
 
 ## Selected projects
